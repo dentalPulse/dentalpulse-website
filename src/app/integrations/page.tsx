@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     'Plugs into the systems your lab already runs. Seamless integration with lab management systems, accounting tools, and messaging channels.',
   alternates: {
-    canonical: 'https://dentalpulse.com/integrations',
+    canonical: 'https://dentalpulseai.com/integrations',
   },
   openGraph: {
     title: 'Integrations & Lab Software Connectivity | DentalPulse',
     description:
       'Plugs into the systems your lab already runs. Seamless integration with lab management systems, accounting tools, and messaging channels.',
-    url: 'https://dentalpulse.com/integrations',
+    url: 'https://dentalpulseai.com/integrations',
   },
 };
 

@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   description:
     'Plug in your numbers to calculate your dental lab return on investment. See what better dentist retention, cross-selling, and reduced acquisition cost add to your bottom line.',
   alternates: {
-    canonical: 'https://dentalpulse.com/roi',
+    canonical: 'https://dentalpulseai.com/roi',
   },
   openGraph: {
     title: 'ROI Calculator | Dental Lab Return on Investment',
     description:
       'Plug in your numbers to calculate your dental lab return on investment. See what better dentist retention, cross-selling, and reduced acquisition cost add to your bottom line.',
-    url: 'https://dentalpulse.com/roi',
+    url: 'https://dentalpulseai.com/roi',
   },
 };
 

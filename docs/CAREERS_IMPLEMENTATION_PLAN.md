@@ -31,7 +31,7 @@ src/
 1. Created `src/app/careers/page.tsx` with complete Next.js metadata:
    - Title: `Careers | DentalPulse`
    - Description: `Join the team building the intelligence layer for dental laboratories. Explore open engineering, product, sales, and operations roles.`
-   - OpenGraph metadata and canonical URL: `https://dentalpulse.com/careers`.
+   - OpenGraph metadata and canonical URL: `https://dentalpulseai.com/careers`.
 2. Created client container `src/components/careers/CareersPageContent.tsx`.
 3. Updated [`src/components/layout/Footer.tsx`](file:///c:/Users/VUI%20Live/Desktop/dentalpulse-website/src/components/layout/Footer.tsx):
    - Updated `Careers` link in Company column from `/#careers` to Next.js `<Link href="/careers">`.

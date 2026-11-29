@@ -32,7 +32,7 @@ src/
 1. Created `src/app/about/page.tsx` with complete Next.js metadata:
    - Title: `About Us | DentalPulse`
    - Description: `DentalPulse is on a mission to help dental laboratories protect doctor relationships and grow sustainably through customer intelligence.`
-   - OpenGraph metadata and canonical URL: `https://dentalpulse.com/about`.
+   - OpenGraph metadata and canonical URL: `https://dentalpulseai.com/about`.
 2. Created client container `src/components/about/AboutPageContent.tsx`.
 3. Updated [`src/components/layout/Footer.tsx`](file:///c:/Users/VUI%20Live/Desktop/dentalpulse-website/src/components/layout/Footer.tsx):
    - Updated `About` link in the Company column from `/#about` to use Next.js `<Link href="/about">`.

@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   description:
     'Campaigns that reach the right dentist at the right time. Build segments from real buying behaviour, launch multi-channel campaigns, and track real case volume.',
   alternates: {
-    canonical: 'https://dentalpulse.com/solutions/marketing',
+    canonical: 'https://dentalpulseai.com/solutions/marketing',
   },
   openGraph: {
     title: 'Solutions for Marketing Teams | DentalPulse',
     description:
       'Campaigns that reach the right dentist at the right time. Build segments from real buying behaviour, launch multi-channel campaigns, and track real case volume.',
-    url: 'https://dentalpulse.com/solutions/marketing',
+    url: 'https://dentalpulseai.com/solutions/marketing',
   },
 };
 

@@ -31,7 +31,7 @@ src/
 1. Created `src/app/resources/page.tsx` with complete Next.js metadata:
    - Title: `Resources & Guides | DentalPulse`
    - Description: `Practical guides and actionable strategies on dentist account retention, wallet-share expansion, sales routines, and marketing for modern dental laboratories.`
-   - OpenGraph metadata and canonical URL: `https://dentalpulse.com/resources`.
+   - OpenGraph metadata and canonical URL: `https://dentalpulseai.com/resources`.
 2. Created `src/components/resources/ResourcesPageContent.tsx` as the client container.
 3. Updated [`src/components/layout/Header.tsx`](file:///c:/Users/VUI%20Live/Desktop/dentalpulse-website/src/components/layout/Header.tsx):
    - Updated `Resources` nav link from `/#resources` to `/resources`.

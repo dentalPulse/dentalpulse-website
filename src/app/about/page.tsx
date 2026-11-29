@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     'DentalPulse is on a mission to help dental laboratories protect doctor relationships and grow sustainably through customer intelligence.',
   alternates: {
-    canonical: 'https://dentalpulse.com/about',
+    canonical: 'https://dentalpulseai.com/about',
   },
   openGraph: {
     title: 'About Us | Our Mission & Leadership | DentalPulse',
     description:
       'DentalPulse is on a mission to help dental laboratories protect doctor relationships and grow sustainably through customer intelligence.',
-    url: 'https://dentalpulse.com/about',
+    url: 'https://dentalpulseai.com/about',
   },
 };
 

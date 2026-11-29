@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description:
     'Learn how DentalPulse collects, protects, and uses information across our AI-powered customer intelligence platform for dental laboratories.',
   alternates: {
-    canonical: 'https://dentalpulse.com/privacy',
+    canonical: 'https://dentalpulseai.com/privacy',
   },
   openGraph: {
     title: 'Privacy Policy | DentalPulse',
     description:
       'Learn how DentalPulse collects, protects, and uses information across our AI-powered customer intelligence platform for dental laboratories.',
-    url: 'https://dentalpulse.com/privacy',
+    url: 'https://dentalpulseai.com/privacy',
   },
 };
 

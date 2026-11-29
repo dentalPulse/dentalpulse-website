@@ -98,7 +98,7 @@
 
 | Route | File | Purpose |
 | :--- | :--- | :--- |
-| `/sitemap.xml` | [`src/app/sitemap.ts`](file:///c:/Users/VUI%20Live/Desktop/dentalpulse-website/src/app/sitemap.ts) | Generates search engine sitemap for `https://dentalpulse.com/` |
+| `/sitemap.xml` | [`src/app/sitemap.ts`](file:///c:/Users/VUI%20Live/Desktop/dentalpulse-website/src/app/sitemap.ts) | Generates search engine sitemap for `https://dentalpulseai.com/` |
 | `/robots.txt` | [`src/app/robots.ts`](file:///c:/Users/VUI%20Live/Desktop/dentalpulse-website/src/app/robots.ts) | Search crawler instructions (allows `/`, disallows `/private/`) |
 | `/favicon.ico` | `src/app/favicon.ico` | Application browser icon |
 

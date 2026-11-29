@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     'Join the team building the intelligence layer for dental laboratories. Explore open engineering, product, sales, and operations roles.',
   alternates: {
-    canonical: 'https://dentalpulse.com/careers',
+    canonical: 'https://dentalpulseai.com/careers',
   },
   openGraph: {
     title: 'Careers | Join DentalPulse',
     description:
       'Join the team building the intelligence layer for dental laboratories. Explore open engineering, product, sales, and operations roles.',
-    url: 'https://dentalpulse.com/careers',
+    url: 'https://dentalpulseai.com/careers',
   },
 };
 

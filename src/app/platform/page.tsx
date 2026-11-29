@@ -13,13 +13,13 @@ export const metadata: Metadata = {
   description:
     'Complete customer intelligence, predictive insights, and automated workflows built specifically for dental laboratories.',
   alternates: {
-    canonical: 'https://dentalpulse.com/platform',
+    canonical: 'https://dentalpulseai.com/platform',
   },
   openGraph: {
     title: 'Platform & Architecture | DentalPulse',
     description:
       'Complete customer intelligence, predictive insights, and automated workflows built specifically for dental laboratories.',
-    url: 'https://dentalpulse.com/platform',
+    url: 'https://dentalpulseai.com/platform',
   },
 };
 
