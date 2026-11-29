@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description:
     'Read the Terms of Use governing access to and use of the DentalPulse customer intelligence platform and website.',
   alternates: {
-    canonical: 'https://dentalpulse.com/terms',
+    canonical: 'https://dentalpulseai.com/terms',
   },
   openGraph: {
     title: 'Terms of Use | DentalPulse',
     description:
       'Read the Terms of Use governing access to and use of the DentalPulse customer intelligence platform and website.',
-    url: 'https://dentalpulse.com/terms',
+    url: 'https://dentalpulseai.com/terms',
   },
 };
 

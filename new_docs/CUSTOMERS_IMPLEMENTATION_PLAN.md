@@ -32,7 +32,7 @@ src/
 1. Created `src/app/customers/page.tsx` with complete Next.js metadata:
    - Title: `Customers & Case Studies | DentalPulse`
    - Description: `See how dental laboratories use DentalPulse to prevent doctor churn, grow high-margin case volume, and automate lab sales workflows.`
-   - OpenGraph metadata and canonical URL: `https://dentalpulse.com/customers`.
+   - OpenGraph metadata and canonical URL: `https://dentalpulseai.com/customers`.
 2. Created `src/components/customers/CustomersPageContent.tsx` as the client container.
 3. Updated [`src/components/layout/Header.tsx`](file:///c:/Users/VUI%20Live/Desktop/dentalpulse-website/src/components/layout/Header.tsx):
    - Updated `Customers` nav link from `/#testimonials` to `/customers`.

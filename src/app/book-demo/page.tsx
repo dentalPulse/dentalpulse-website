@@ -8,13 +8,13 @@ export const metadata: Metadata = {
   description:
     'See your dental lab’s customers clearly in 30 minutes. Schedule a tailored walkthrough with the Dental Pulse team.',
   alternates: {
-    canonical: 'https://dentalpulse.com/book-demo',
+    canonical: 'https://dentalpulseai.com/book-demo',
   },
   openGraph: {
     title: 'Book a 30-Minute Lab Demo | DentalPulse',
     description:
       'See your dental lab’s customers clearly in 30 minutes. Schedule a tailored walkthrough with the Dental Pulse team.',
-    url: 'https://dentalpulse.com/book-demo',
+    url: 'https://dentalpulseai.com/book-demo',
   },
 };
 

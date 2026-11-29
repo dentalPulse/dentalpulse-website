@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   description:
     'Walk into every dental practice knowing what to say. Start each day with a ranked list of priority stops and talking points.',
   alternates: {
-    canonical: 'https://dentalpulse.com/solutions/sales-reps',
+    canonical: 'https://dentalpulseai.com/solutions/sales-reps',
   },
   openGraph: {
     title: 'Solutions for Sales Representatives | DentalPulse',
     description:
       'Walk into every dental practice knowing what to say. Start each day with a ranked list of priority stops and talking points.',
-    url: 'https://dentalpulse.com/solutions/sales-reps',
+    url: 'https://dentalpulseai.com/solutions/sales-reps',
   },
 };
 

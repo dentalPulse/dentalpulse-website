@@ -35,13 +35,13 @@ export const metadata: Metadata = {
   description:
     'Pricing that grows with your lab. Transparent plans for dental laboratory customer intelligence, marketing automation, and AI predictive insights.',
   alternates: {
-    canonical: 'https://dentalpulse.com/pricing',
+    canonical: 'https://dentalpulseai.com/pricing',
   },
   openGraph: {
     title: 'Pricing | Transparent Plans for Dental Labs',
     description:
       'Pricing that grows with your lab. Transparent plans for dental laboratory customer intelligence, marketing automation, and AI predictive insights.',
-    url: 'https://dentalpulse.com/pricing',
+    url: 'https://dentalpulseai.com/pricing',
   },
 };
 

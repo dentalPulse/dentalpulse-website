@@ -6,13 +6,13 @@ export const metadata: Metadata = {
   description:
     'Practical guides and actionable strategies on dentist account retention, wallet-share expansion, sales routines, and marketing for modern dental laboratories.',
   alternates: {
-    canonical: 'https://dentalpulse.com/resources',
+    canonical: 'https://dentalpulseai.com/resources',
   },
   openGraph: {
     title: 'Resources, Playbooks & Lab Growth Guides | DentalPulse',
     description:
       'Practical guides and actionable strategies on dentist account retention, wallet-share expansion, sales routines, and marketing for modern dental laboratories.',
-    url: 'https://dentalpulse.com/resources',
+    url: 'https://dentalpulseai.com/resources',
   },
 };
 

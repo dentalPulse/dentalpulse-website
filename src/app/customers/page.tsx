@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   description:
     'See how dental laboratories use DentalPulse to prevent doctor churn, grow high-margin case volume, and automate lab sales workflows.',
   alternates: {
-    canonical: 'https://dentalpulse.com/customers',
+    canonical: 'https://dentalpulseai.com/customers',
   },
   openGraph: {
     title: 'Customers & Case Studies | DentalPulse',
     description:
       'See how dental laboratories use DentalPulse to prevent doctor churn, grow high-margin case volume, and automate lab sales workflows.',
-    url: 'https://dentalpulse.com/customers',
+    url: 'https://dentalpulseai.com/customers',
   },
 };
 

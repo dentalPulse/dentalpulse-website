@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   description:
     'Complete visibility into lab revenue, retention, customer lifetime value and accounts at risk on a single executive dashboard.',
   alternates: {
-    canonical: 'https://dentalpulse.com/solutions',
+    canonical: 'https://dentalpulseai.com/solutions',
   },
   openGraph: {
     title: 'Solutions for Lab Owners & C-Suite | DentalPulse',
     description:
       'Complete visibility into lab revenue, retention, customer lifetime value and accounts at risk on a single executive dashboard.',
-    url: 'https://dentalpulse.com/solutions',
+    url: 'https://dentalpulseai.com/solutions',
   },
 };
 

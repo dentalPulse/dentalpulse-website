@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   description:
     'Turn everyday lab data into smarter actions and sustainable growth. AI-powered customer intelligence and automated retention playbooks for dental labs.',
   alternates: {
-    canonical: 'https://dentalpulse.com',
+    canonical: 'https://dentalpulseai.com',
   },
 };
 

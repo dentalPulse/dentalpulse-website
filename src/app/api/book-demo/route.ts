@@ -14,6 +14,7 @@ interface BookDemoPayload {
 
 const DEFAULT_RECIPIENTS = [
   'dentalpulse2026@gmail.com',
+  'info@dentalpulseai.com',
   'akash.manchanda@vuilive.com',
 ];
 

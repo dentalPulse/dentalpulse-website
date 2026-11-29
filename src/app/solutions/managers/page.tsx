@@ -12,13 +12,13 @@ export const metadata: Metadata = {
   description:
     'Coach your lab team with the numbers that matter. See every rep’s accounts, alerts, and follow-through in one place.',
   alternates: {
-    canonical: 'https://dentalpulse.com/solutions/managers',
+    canonical: 'https://dentalpulseai.com/solutions/managers',
   },
   openGraph: {
     title: 'Solutions for Sales & CS Managers | DentalPulse',
     description:
       'Coach your lab team with the numbers that matter. See every rep’s accounts, alerts, and follow-through in one place.',
-    url: 'https://dentalpulse.com/solutions/managers',
+    url: 'https://dentalpulseai.com/solutions/managers',
   },
 };
 

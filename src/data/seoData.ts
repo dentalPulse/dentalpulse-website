@@ -1,7 +1,7 @@
 import { PRICING_PLANS } from './pricingData';
 import { SOCIAL_LINKS, COMPANY_CONTACT } from './navigationData';
 
-export const BASE_URL = 'https://dentalpulse.com';
+export const BASE_URL = 'https://dentalpulseai.com';
 
 /**
  * Organization Schema (Schema.org/Organization)
