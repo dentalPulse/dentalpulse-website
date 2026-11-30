@@ -8,14 +8,14 @@ import { MarketingRolesCrosslink } from '@/components/solutions/marketing/Market
 import { MarketingCTA } from '@/components/solutions/marketing/MarketingCTA';
 
 export const metadata: Metadata = {
-  title: 'Solutions for Marketing Teams | DentalPulse',
+  title: 'Solutions for Marketing Teams | DENTAL PULSE INC',
   description:
     'Campaigns that reach the right dentist at the right time. Build segments from real buying behaviour, launch multi-channel campaigns, and track real case volume.',
   alternates: {
     canonical: 'https://dentalpulseai.com/solutions/marketing',
   },
   openGraph: {
-    title: 'Solutions for Marketing Teams | DentalPulse',
+    title: 'Solutions for Marketing Teams | DENTAL PULSE INC',
     description:
       'Campaigns that reach the right dentist at the right time. Build segments from real buying behaviour, launch multi-channel campaigns, and track real case volume.',
     url: 'https://dentalpulseai.com/solutions/marketing',

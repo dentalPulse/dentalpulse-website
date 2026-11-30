@@ -3,14 +3,14 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
 export const metadata: Metadata = {
-  title: 'Customers & Case Studies | DentalPulse',
+  title: 'Customers & Case Studies | DENTAL PULSE INC',
   description:
     'See how dental laboratories use DentalPulse to prevent doctor churn, grow high-margin case volume, and automate lab sales workflows.',
   alternates: {
     canonical: 'https://dentalpulseai.com/customers',
   },
   openGraph: {
-    title: 'Customers & Case Studies | DentalPulse',
+    title: 'Customers & Case Studies | DENTAL PULSE INC',
     description:
       'See how dental laboratories use DentalPulse to prevent doctor churn, grow high-margin case volume, and automate lab sales workflows.',
     url: 'https://dentalpulseai.com/customers',

@@ -4,14 +4,14 @@ import Link from 'next/link';
 import { COMPANY_CONTACT } from '@/data/navigationData';
 
 export const metadata: Metadata = {
-  title: 'Terms of Use | DentalPulse',
+  title: 'Terms of Use | DENTAL PULSE INC',
   description:
     'Read the Terms of Use governing access to and use of the DentalPulse customer intelligence platform and website.',
   alternates: {
     canonical: 'https://dentalpulseai.com/terms',
   },
   openGraph: {
-    title: 'Terms of Use | DentalPulse',
+    title: 'Terms of Use | DENTAL PULSE INC',
     description:
       'Read the Terms of Use governing access to and use of the DentalPulse customer intelligence platform and website.',
     url: 'https://dentalpulseai.com/terms',

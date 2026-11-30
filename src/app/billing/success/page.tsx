@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Payment Received | DentalPulse',
+  title: 'Payment Received | DENTAL PULSE INC',
   robots: {
     index: false,
     follow: false,

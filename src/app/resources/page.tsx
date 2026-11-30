@@ -2,14 +2,14 @@ import type { Metadata } from 'next';
 import { ResourcesPageContent } from '@/components/resources/ResourcesPageContent';
 
 export const metadata: Metadata = {
-  title: 'Resources, Playbooks & Lab Growth Guides | DentalPulse',
+  title: 'Resources, Playbooks & Lab Growth Guides | DENTAL PULSE INC',
   description:
     'Practical guides and actionable strategies on dentist account retention, wallet-share expansion, sales routines, and marketing for modern dental laboratories.',
   alternates: {
     canonical: 'https://dentalpulseai.com/resources',
   },
   openGraph: {
-    title: 'Resources, Playbooks & Lab Growth Guides | DentalPulse',
+    title: 'Resources, Playbooks & Lab Growth Guides | DENTAL PULSE INC',
     description:
       'Practical guides and actionable strategies on dentist account retention, wallet-share expansion, sales routines, and marketing for modern dental laboratories.',
     url: 'https://dentalpulseai.com/resources',

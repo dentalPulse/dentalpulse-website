@@ -149,11 +149,10 @@ export function Header() {
 
   return (
     <header
-      className={`w-full bg-[#0A0A0A] border-b border-[#222222] sticky top-0 z-50 transition-all duration-300 ease-in-out ${
-        isSticky || isMenuOpen
+      className={`w-full bg-[#0A0A0A] border-b border-[#222222] sticky top-0 z-50 transition-all duration-300 ease-in-out ${isSticky || isMenuOpen
           ? 'translate-y-0 opacity-100 pointer-events-auto'
           : '-translate-y-full opacity-0 pointer-events-none'
-      } ${isScrolled && isSticky ? 'shadow-lg' : ''}`}
+        } ${isScrolled && isSticky ? 'shadow-lg' : ''}`}
     >
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6 py-3.5 sm:py-4 flex items-center justify-between gap-3 sm:gap-4">
         {/* Brand Logo */}
@@ -166,7 +165,7 @@ export function Header() {
           <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
             <Image
               src="/dental_pulse_white.png"
-              alt="Dental Pulse"
+              alt="DENTAL PULSE INC"
               width={182}
               height={33}
               className="h-[28px] sm:h-[32px] w-auto object-contain transition-opacity group-hover:opacity-90"
@@ -189,9 +188,8 @@ export function Header() {
                 <Link
                   href={link.href}
                   onClick={(e) => handleSmoothClick(e, link.href)}
-                  className={`transition-colors duration-200 ${
-                    active ? 'text-[#12F095] font-semibold' : 'text-[#E6E6E6] hover:text-[#12F095]'
-                  }`}
+                  className={`transition-colors duration-200 ${active ? 'text-[#12F095] font-semibold' : 'text-[#E6E6E6] hover:text-[#12F095]'
+                    }`}
                 >
                   {link.label}
                 </Link>
@@ -265,9 +263,8 @@ export function Header() {
                       handleSmoothClick(e, link.href);
                       setIsMenuOpen(false);
                     }}
-                    className={`py-1.5 transition-colors duration-200 ${
-                      active ? 'text-[#12F095] font-semibold' : 'text-[#E6E6E6] hover:text-[#12F095]'
-                    }`}
+                    className={`py-1.5 transition-colors duration-200 ${active ? 'text-[#12F095] font-semibold' : 'text-[#E6E6E6] hover:text-[#12F095]'
+                      }`}
                   >
                     {link.label}
                   </Link>

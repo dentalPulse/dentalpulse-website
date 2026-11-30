@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Checkout Cancelled | DentalPulse',
+  title: 'Checkout Cancelled | DENTAL PULSE INC',
   robots: {
     index: false,
     follow: false,

@@ -8,14 +8,14 @@ import { ManagersRolesCrosslink } from '@/components/solutions/managers/Managers
 import { ManagersCTA } from '@/components/solutions/managers/ManagersCTA';
 
 export const metadata: Metadata = {
-  title: 'Solutions for Sales & CS Managers | DentalPulse',
+  title: 'Solutions for Sales & CS Managers | DENTAL PULSE INC',
   description:
     'Coach your lab team with the numbers that matter. See every rep’s accounts, alerts, and follow-through in one place.',
   alternates: {
     canonical: 'https://dentalpulseai.com/solutions/managers',
   },
   openGraph: {
-    title: 'Solutions for Sales & CS Managers | DentalPulse',
+    title: 'Solutions for Sales & CS Managers | DENTAL PULSE INC',
     description:
       'Coach your lab team with the numbers that matter. See every rep’s accounts, alerts, and follow-through in one place.',
     url: 'https://dentalpulseai.com/solutions/managers',
