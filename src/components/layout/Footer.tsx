@@ -77,11 +77,10 @@ export function Footer() {
         <Link
           href={href}
           onClick={(e) => handleSmoothClick(e, href)}
-          className={`transition-colors duration-200 ${
-            active
+          className={`transition-colors duration-200 ${active
               ? 'text-[#12F095] font-semibold'
               : 'text-[#BDBDBD] hover:text-[#12F095]'
-          }`}
+            }`}
         >
           {children}
         </Link>
@@ -105,7 +104,7 @@ export function Footer() {
               <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
                 <Image
                   src="/dental_pulse_white.png"
-                  alt="Dental Pulse"
+                  alt="DENTAL PULSE INC"
                   width={182}
                   height={33}
                   className="h-[32px] w-auto object-contain transition-opacity group-hover:opacity-90"
@@ -143,6 +142,13 @@ export function Footer() {
                 className="text-[#BDBDBD] hover:text-[#12F095] transition-colors"
               >
                 {COMPANY_CONTACT.email}
+              </motion.a>
+              <motion.a
+                whileHover={{ x: 4 }}
+                href={`tel:${COMPANY_CONTACT.phone.replace(/\s+/g, '')}`}
+                className="text-[#BDBDBD] hover:text-[#12F095] transition-colors"
+              >
+                {COMPANY_CONTACT.phone}
               </motion.a>
               <div className="flex items-center gap-3 mt-1">
                 {SOCIAL_LINKS.map((s) => (

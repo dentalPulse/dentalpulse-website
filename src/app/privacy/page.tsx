@@ -4,14 +4,14 @@ import Link from 'next/link';
 import { COMPANY_CONTACT } from '@/data/navigationData';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | DentalPulse',
+  title: 'Privacy Policy | DENTAL PULSE INC',
   description:
     'Learn how DentalPulse collects, protects, and uses information across our AI-powered customer intelligence platform for dental laboratories.',
   alternates: {
     canonical: 'https://dentalpulseai.com/privacy',
   },
   openGraph: {
-    title: 'Privacy Policy | DentalPulse',
+    title: 'Privacy Policy | DENTAL PULSE INC',
     description:
       'Learn how DentalPulse collects, protects, and uses information across our AI-powered customer intelligence platform for dental laboratories.',
     url: 'https://dentalpulseai.com/privacy',
@@ -44,7 +44,7 @@ export default function PrivacyPolicyPage() {
               1. Overview
             </h2>
             <p>
-              DentalPulse (&ldquo;DentalPulse,&rdquo; &ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) provides an AI-powered customer intelligence, CRM, and automated marketing platform designed specifically for dental laboratories. This Privacy Policy explains how we collect, use, disclose, and safeguard information when you visit our website, request a demo, or use our software-as-a-service platform.
+              DENTAL PULSE INC (&ldquo;DentalPulse,&rdquo; &ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) provides an AI-powered customer intelligence, CRM, and automated marketing platform designed specifically for dental laboratories. This Privacy Policy explains how we collect, use, disclose, and safeguard information when you visit our website, request a demo, or use our software-as-a-service platform.
             </p>
           </div>
 

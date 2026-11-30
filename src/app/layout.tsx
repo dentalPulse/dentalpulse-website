@@ -20,8 +20,8 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://dentalpulseai.com"),
   title: {
-    default: "DentalPulse | See clearly. Grow smarter.",
-    template: "%s | DentalPulse",
+    default: "DENTAL PULSE INC | See clearly. Grow smarter.",
+    template: "%s | DENTAL PULSE INC",
   },
   description: "Turn everyday lab data into smarter actions and sustainable growth. AI-powered analytics and customer intelligence for dental labs.",
   keywords: [
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     apple: "/Dental_Pulse_Logo_Black.ico",
   },
   openGraph: {
-    title: "DentalPulse | See clearly. Grow smarter.",
+    title: "DENTAL PULSE INC | See clearly. Grow smarter.",
     description: "AI-powered customer intelligence and automated growth playbooks for dental laboratories.",
     url: "https://dentalpulseai.com",
     siteName: "DentalPulse",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "DentalPulse | See clearly. Grow smarter.",
+    title: "DENTAL PULSE INC | See clearly. Grow smarter.",
     description: "Turn everyday lab data into smarter actions and sustainable growth.",
     images: ["/dental_pulse.png"],
     creator: "@DentalPulse",

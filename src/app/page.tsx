@@ -12,7 +12,7 @@ import { RolesSection } from '@/components/landing/RolesSection';
 import { BottomCTA } from '@/components/landing/BottomCTA';
 
 export const metadata: Metadata = {
-  title: 'DentalPulse | See clearly. Grow smarter.',
+  title: 'DENTAL PULSE INC | See clearly. Grow smarter.',
   description:
     'Turn everyday lab data into smarter actions and sustainable growth. AI-powered customer intelligence and automated retention playbooks for dental labs.',
   alternates: {

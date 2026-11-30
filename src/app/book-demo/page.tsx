@@ -4,14 +4,14 @@ import { BookDemoLeft } from '@/components/book-demo/BookDemoLeft';
 import { BookDemoForm } from '@/components/book-demo/BookDemoForm';
 
 export const metadata: Metadata = {
-  title: 'Book a 30-Minute Lab Demo | DentalPulse',
+  title: 'Book a 30-Minute Lab Demo | DENTAL PULSE INC',
   description:
     'See your dental lab’s customers clearly in 30 minutes. Schedule a tailored walkthrough with the Dental Pulse team.',
   alternates: {
     canonical: 'https://dentalpulseai.com/book-demo',
   },
   openGraph: {
-    title: 'Book a 30-Minute Lab Demo | DentalPulse',
+    title: 'Book a 30-Minute Lab Demo | DENTAL PULSE INC',
     description:
       'See your dental lab’s customers clearly in 30 minutes. Schedule a tailored walkthrough with the Dental Pulse team.',
     url: 'https://dentalpulseai.com/book-demo',

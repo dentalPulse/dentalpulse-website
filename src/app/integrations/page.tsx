@@ -5,14 +5,14 @@ import { IntegrationsHowItWorks } from '@/components/integrations/IntegrationsHo
 import { IntegrationsRequestBanner } from '@/components/integrations/IntegrationsRequestBanner';
 
 export const metadata: Metadata = {
-  title: 'Integrations & Lab Software Connectivity | DentalPulse',
+  title: 'Integrations & Lab Software Connectivity | DENTAL PULSE INC',
   description:
     'Plugs into the systems your lab already runs. Seamless integration with lab management systems, accounting tools, and messaging channels.',
   alternates: {
     canonical: 'https://dentalpulseai.com/integrations',
   },
   openGraph: {
-    title: 'Integrations & Lab Software Connectivity | DentalPulse',
+    title: 'Integrations & Lab Software Connectivity | DENTAL PULSE INC',
     description:
       'Plugs into the systems your lab already runs. Seamless integration with lab management systems, accounting tools, and messaging channels.',
     url: 'https://dentalpulseai.com/integrations',

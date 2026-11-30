@@ -8,14 +8,14 @@ import { SalesRepsRolesCrosslink } from '@/components/solutions/sales-reps/Sales
 import { SalesRepsCTA } from '@/components/solutions/sales-reps/SalesRepsCTA';
 
 export const metadata: Metadata = {
-  title: 'Solutions for Sales Representatives | DentalPulse',
+  title: 'Solutions for Sales Representatives | DENTAL PULSE INC',
   description:
     'Walk into every dental practice knowing what to say. Start each day with a ranked list of priority stops and talking points.',
   alternates: {
     canonical: 'https://dentalpulseai.com/solutions/sales-reps',
   },
   openGraph: {
-    title: 'Solutions for Sales Representatives | DentalPulse',
+    title: 'Solutions for Sales Representatives | DENTAL PULSE INC',
     description:
       'Walk into every dental practice knowing what to say. Start each day with a ranked list of priority stops and talking points.',
     url: 'https://dentalpulseai.com/solutions/sales-reps',

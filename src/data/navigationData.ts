@@ -58,6 +58,7 @@ export const COMPANY_CONTACT = {
   addressLine1: '8 The Green, Suite A',
   addressLine2: 'Dover, DE 19901, USA',
   email: 'info@dentalpulseai.com',
+  phone: '+1 845 546 8181',
 };
 
 export const SOCIAL_LINKS: SocialLink[] = [
