@@ -1,3 +1,27 @@
+export interface CountryCodeOption {
+  code: string;
+  flag: string;
+  label: string;
+}
+
+export const COUNTRY_CODES: CountryCodeOption[] = [
+  { code: '+1', flag: '🇺🇸', label: 'US/CA (+1)' },
+  { code: '+44', flag: '🇬🇧', label: 'UK (+44)' },
+  { code: '+61', flag: '🇦🇺', label: 'AU (+61)' },
+  { code: '+91', flag: '🇮🇳', label: 'IN (+91)' },
+  { code: '+49', flag: '🇩🇪', label: 'DE (+49)' },
+  { code: '+33', flag: '🇫🇷', label: 'FR (+33)' },
+  { code: '+34', flag: '🇪🇸', label: 'ES (+34)' },
+  { code: '+39', flag: '🇮🇹', label: 'IT (+39)' },
+  { code: '+81', flag: '🇯🇵', label: 'JP (+81)' },
+  { code: '+971', flag: '🇦🇪', label: 'AE (+971)' },
+  { code: '+52', flag: '🇲🇽', label: 'MX (+52)' },
+  { code: '+55', flag: '🇧🇷', label: 'BR (+55)' },
+  { code: '+41', flag: '🇨🇭', label: 'CH (+41)' },
+  { code: '+31', flag: '🇳🇱', label: 'NL (+31)' },
+  { code: '+64', flag: '🇳🇿', label: 'NZ (+64)' },
+];
+
 export interface PhoneValidationRule {
   min: number;
   max: number;
