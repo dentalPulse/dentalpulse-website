@@ -6,7 +6,8 @@ interface BookDemoPayload {
   lastName: string;
   email: string;
   labName: string;
-  phone?: string;
+  phone: string;
+  countryCode?: string;
   role?: string;
   accounts?: string;
   message?: string;
@@ -24,9 +25,27 @@ export async function POST(request: Request) {
     const { firstName, lastName, email, labName, phone, role, accounts, message } = body;
 
     // Validate required fields
-    if (!firstName?.trim() || !lastName?.trim() || !email?.trim() || !labName?.trim()) {
+    if (
+      !firstName?.trim() ||
+      !lastName?.trim() ||
+      !email?.trim() ||
+      !labName?.trim() ||
+      !phone?.trim()
+    ) {
       return NextResponse.json(
-        { error: 'Please provide all required fields: first name, last name, email, and lab name.' },
+        {
+          error:
+            'Please provide all required fields: first name, last name, email, lab name, and phone number.',
+        },
+        { status: 400 }
+      );
+    }
+
+    // Validate phone number format (must include digits, optionally prefixed with +countryCode)
+    const normalizedPhone = phone.replace(/[\s()-]/g, '');
+    if (!/^\+\d{8,15}$/.test(normalizedPhone)) {
+      return NextResponse.json(
+        { error: 'Please provide a valid phone number with country code.' },
         { status: 400 }
       );
     }

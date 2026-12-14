@@ -3,11 +3,19 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
+import {
+  COUNTRY_CODES,
+  getPhoneValidationRule,
+  validatePhoneNumber,
+} from '@/utils/validation';
 
 export function BookDemoForm() {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [phoneError, setPhoneError] = useState<string | null>(null);
+  const [countryCode, setCountryCode] = useState<string>('+1');
+  const phoneRule = getPhoneValidationRule(countryCode);
 
   const [formData, setFormData] = useState({
     firstName: '',
@@ -29,10 +37,40 @@ export function BookDemoForm() {
     }));
   };
 
+  const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setPhoneError(null);
+    setErrorMessage(null);
+    const numericOnly = e.target.value.replace(/\D/g, '').slice(0, phoneRule.max);
+    setFormData((prev) => ({
+      ...prev,
+      phone: numericOnly,
+    }));
+  };
+
+  const handleCountryCodeChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
+    const nextCode = e.target.value;
+    const nextRule = getPhoneValidationRule(nextCode);
+    setCountryCode(nextCode);
+    setPhoneError(null);
+    setErrorMessage(null);
+    setFormData((prev) => ({
+      ...prev,
+      phone: prev.phone.slice(0, nextRule.max),
+    }));
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitting(true);
     setErrorMessage(null);
+
+    const phoneValidationError = validatePhoneNumber(formData.phone, countryCode);
+    if (phoneValidationError) {
+      setPhoneError(phoneValidationError);
+      return;
+    }
+
+    setPhoneError(null);
+    setIsSubmitting(true);
 
     try {
       const response = await fetch('/api/book-demo', {
@@ -40,7 +78,11 @@ export function BookDemoForm() {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({
+          ...formData,
+          phone: `${countryCode}${formData.phone.trim()}`,
+          countryCode,
+        }),
       });
 
       const data = await response.json();
@@ -72,6 +114,8 @@ export function BookDemoForm() {
       accounts: '100–300',
       message: '',
     });
+    setCountryCode('+1');
+    setPhoneError(null);
     setErrorMessage(null);
     setIsSubmitting(false);
     setIsSubmitted(false);
@@ -194,18 +238,52 @@ export function BookDemoForm() {
 
               <div className="flex flex-col gap-1.5">
                 <label htmlFor="d-phone" className="text-[14px] font-bold text-[#0A0A0A]">
-                  Phone <span className="font-medium text-[#5C5C5C]">(optional)</span>
+                  Phone <span className="text-[#067A47]">*</span>
                 </label>
-                <input
-                  id="d-phone"
-                  name="phone"
-                  type="tel"
-                  disabled={isSubmitting}
-                  autoComplete="tel"
-                  value={formData.phone}
-                  onChange={handleChange}
-                  className="min-h-[48px] px-3.5 rounded-[12px] border border-[#D6D6D6] bg-white text-[16px] text-[#0A0A0A] focus:outline-none focus:border-[#067A47] focus:ring-1 focus:ring-[#067A47] transition-all disabled:opacity-60 disabled:cursor-not-allowed"
-                />
+                <div className="flex items-center gap-2">
+                  <div className="relative shrink-0">
+                    <select
+                      aria-label="Country code"
+                      value={countryCode}
+                      disabled={isSubmitting}
+                      onChange={handleCountryCodeChange}
+                      className="min-h-[48px] pl-2.5 pr-6 rounded-[12px] border border-[#D6D6D6] bg-white text-[14px] font-semibold text-[#0A0A0A] focus:outline-none focus:border-[#067A47] focus:ring-1 focus:ring-[#067A47] transition-all cursor-pointer appearance-none disabled:opacity-60 disabled:cursor-not-allowed"
+                    >
+                      {COUNTRY_CODES.map((c) => (
+                        <option key={c.code} value={c.code}>
+                          {c.flag} {c.code}
+                        </option>
+                      ))}
+                    </select>
+                    <div className="pointer-events-none absolute right-2 top-1/2 -translate-y-1/2 text-[#5C5C5C]">
+                      <svg width="8" height="5" viewBox="0 0 10 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M1 1l4 4 4-4" />
+                      </svg>
+                    </div>
+                  </div>
+                  <input
+                    id="d-phone"
+                    name="phone"
+                    type="tel"
+                    inputMode="numeric"
+                    pattern="[0-9]*"
+                    required
+                    disabled={isSubmitting}
+                    autoComplete="tel-national"
+                    maxLength={phoneRule.max}
+                    placeholder={phoneRule.placeholder}
+                    value={formData.phone}
+                    onChange={handlePhoneChange}
+                    className={`flex-1 min-w-0 min-h-[48px] px-3.5 rounded-[12px] border bg-white text-[16px] text-[#0A0A0A] placeholder-[#999999] focus:outline-none focus:border-[#067A47] focus:ring-1 focus:ring-[#067A47] transition-all disabled:opacity-60 disabled:cursor-not-allowed ${
+                      phoneError ? 'border-red-500 bg-red-50/20' : 'border-[#D6D6D6]'
+                    }`}
+                  />
+                </div>
+                {phoneError && (
+                  <p className="m-0 text-[12px] text-red-600 font-medium">
+                    {phoneError}
+                  </p>
+                )}
               </div>
             </div>
 
