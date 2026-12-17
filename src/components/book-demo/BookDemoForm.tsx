@@ -1,7 +1,8 @@
 "use client";
 
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 import Link from 'next/link';
+import Script from 'next/script';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   COUNTRY_CODES,
@@ -9,13 +10,84 @@ import {
   validatePhoneNumber,
 } from '@/utils/validation';
 
+interface TurnstileInstance {
+  render: (
+    container: HTMLElement,
+    options: {
+      sitekey: string;
+      theme?: 'light' | 'dark' | 'auto';
+      callback?: (token: string) => void;
+      'expired-callback'?: () => void;
+      'error-callback'?: () => void;
+    }
+  ) => string;
+  reset: (widgetId?: string) => void;
+  remove: (widgetId?: string) => void;
+}
+
+declare global {
+  interface Window {
+    turnstile?: TurnstileInstance;
+  }
+}
+
+const TURNSTILE_SITE_KEY =
+  process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || '1x00000000000000000000AA';
+
 export function BookDemoForm() {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [phoneError, setPhoneError] = useState<string | null>(null);
+  const [captchaToken, setCaptchaToken] = useState<string | null>(null);
+  const [captchaError, setCaptchaError] = useState<string | null>(null);
   const [countryCode, setCountryCode] = useState<string>('+1');
   const phoneRule = getPhoneValidationRule(countryCode);
+  const turnstileContainerRef = useRef<HTMLDivElement | null>(null);
+  const turnstileWidgetIdRef = useRef<string | null>(null);
+
+  const renderTurnstile = useCallback(() => {
+    if (
+      typeof window === 'undefined' ||
+      !window.turnstile ||
+      !turnstileContainerRef.current ||
+      turnstileWidgetIdRef.current
+    ) {
+      return;
+    }
+
+    turnstileWidgetIdRef.current = window.turnstile.render(
+      turnstileContainerRef.current,
+      {
+        sitekey: TURNSTILE_SITE_KEY,
+        theme: 'light',
+        callback: (token: string) => {
+          setCaptchaToken(token);
+          setCaptchaError(null);
+        },
+        'expired-callback': () => {
+          setCaptchaToken(null);
+        },
+        'error-callback': () => {
+          setCaptchaToken(null);
+          setCaptchaError('CAPTCHA failed to load. Please refresh and try again.');
+        },
+      }
+    );
+  }, []);
+
+  useEffect(() => {
+    if (!isSubmitted) {
+      renderTurnstile();
+    }
+
+    return () => {
+      if (typeof window !== 'undefined' && window.turnstile && turnstileWidgetIdRef.current) {
+        window.turnstile.remove(turnstileWidgetIdRef.current);
+        turnstileWidgetIdRef.current = null;
+      }
+    };
+  }, [isSubmitted, renderTurnstile]);
 
   const [formData, setFormData] = useState({
     firstName: '',
@@ -69,7 +141,13 @@ export function BookDemoForm() {
       return;
     }
 
+    if (!captchaToken) {
+      setCaptchaError('Please complete the CAPTCHA verification.');
+      return;
+    }
+
     setPhoneError(null);
+    setCaptchaError(null);
     setIsSubmitting(true);
 
     try {
@@ -82,6 +160,7 @@ export function BookDemoForm() {
           ...formData,
           phone: `${countryCode}${formData.phone.trim()}`,
           countryCode,
+          captchaToken,
         }),
       });
 
@@ -98,6 +177,10 @@ export function BookDemoForm() {
           ? err.message
           : 'Something went wrong while booking your demo. Please try again.';
       setErrorMessage(message);
+      setCaptchaToken(null);
+      if (typeof window !== 'undefined' && window.turnstile && turnstileWidgetIdRef.current) {
+        window.turnstile.reset(turnstileWidgetIdRef.current);
+      }
     } finally {
       setIsSubmitting(false);
     }
@@ -116,6 +199,8 @@ export function BookDemoForm() {
     });
     setCountryCode('+1');
     setPhoneError(null);
+    setCaptchaToken(null);
+    setCaptchaError(null);
     setErrorMessage(null);
     setIsSubmitting(false);
     setIsSubmitted(false);
@@ -123,6 +208,11 @@ export function BookDemoForm() {
 
   return (
     <div className="flex-1 min-w-0 w-full max-w-[620px]">
+      <Script
+        src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"
+        strategy="afterInteractive"
+        onLoad={renderTurnstile}
+      />
       <AnimatePresence mode="wait">
         {!isSubmitted ? (
           <motion.form
@@ -345,6 +435,16 @@ export function BookDemoForm() {
                 onChange={handleChange}
                 className="p-3.5 rounded-[12px] border border-[#D6D6D6] bg-white text-[16px] text-[#0A0A0A] placeholder-[#999999] focus:outline-none focus:border-[#067A47] focus:ring-1 focus:ring-[#067A47] resize-y transition-all disabled:opacity-60 disabled:cursor-not-allowed"
               />
+            </div>
+
+            {/* Cloudflare Turnstile CAPTCHA */}
+            <div className="flex flex-col items-center gap-1.5 pt-1">
+              <div ref={turnstileContainerRef} />
+              {captchaError && (
+                <p className="m-0 text-[12px] text-red-600 font-medium text-center">
+                  {captchaError}
+                </p>
+              )}
             </div>
 
             {/* Submit Button */}

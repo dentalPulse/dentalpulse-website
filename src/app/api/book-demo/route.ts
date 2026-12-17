@@ -11,6 +11,7 @@ interface BookDemoPayload {
   role?: string;
   accounts?: string;
   message?: string;
+  captchaToken?: string;
 }
 
 const DEFAULT_RECIPIENTS = [
@@ -22,7 +23,59 @@ const DEFAULT_RECIPIENTS = [
 export async function POST(request: Request) {
   try {
     const body: BookDemoPayload = await request.json();
-    const { firstName, lastName, email, labName, phone, role, accounts, message } = body;
+    const {
+      firstName,
+      lastName,
+      email,
+      labName,
+      phone,
+      role,
+      accounts,
+      message,
+      captchaToken,
+    } = body;
+
+    // Verify Cloudflare Turnstile CAPTCHA token
+    if (!captchaToken?.trim()) {
+      return NextResponse.json(
+        { error: 'Please complete the CAPTCHA verification.' },
+        { status: 400 }
+      );
+    }
+
+    const turnstileSecret =
+      process.env.TURNSTILE_SECRET_KEY ||
+      (process.env.NODE_ENV !== 'production' ? '1x0000000000000000000000000000000AA' : '');
+
+    if (!turnstileSecret) {
+      console.error('TURNSTILE_SECRET_KEY is not configured in environment variables.');
+      return NextResponse.json(
+        { error: 'CAPTCHA service is not configured.' },
+        { status: 500 }
+      );
+    }
+
+    const verifyResponse = await fetch(
+      'https://challenges.cloudflare.com/turnstile/v0/siteverify',
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/x-www-form-urlencoded',
+        },
+        body: new URLSearchParams({
+          secret: turnstileSecret,
+          response: captchaToken.trim(),
+        }),
+      }
+    );
+
+    const verifyData: { success?: boolean } = await verifyResponse.json();
+    if (!verifyResponse.ok || !verifyData.success) {
+      return NextResponse.json(
+        { error: 'CAPTCHA verification failed. Please try again.' },
+        { status: 400 }
+      );
+    }
 
     // Validate required fields
     if (
