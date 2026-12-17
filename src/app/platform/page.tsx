@@ -9,14 +9,14 @@ import { SecuritySection } from '@/components/platform/SecuritySection';
 import { PlatformCTA } from '@/components/platform/PlatformCTA';
 
 export const metadata: Metadata = {
-  title: 'Platform & Architecture | DENTAL PULSE INC',
+  title: 'Platform & Architecture | DENTAL PULSE INDIA PRIVATE LIMITED',
   description:
     'Complete customer intelligence, predictive insights, and automated workflows built specifically for dental laboratories.',
   alternates: {
     canonical: 'https://dentalpulseai.com/platform',
   },
   openGraph: {
-    title: 'Platform & Architecture | DENTAL PULSE INC',
+    title: 'Platform & Architecture | DENTAL PULSE INDIA PRIVATE LIMITED',
     description:
       'Complete customer intelligence, predictive insights, and automated workflows built specifically for dental laboratories.',
     url: 'https://dentalpulseai.com/platform',

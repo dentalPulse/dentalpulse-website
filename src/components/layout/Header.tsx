@@ -165,7 +165,7 @@ export function Header() {
           <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
             <Image
               src="/dental_pulse_white.png"
-              alt="DENTAL PULSE INC"
+              alt="DENTAL PULSE INDIA PRIVATE LIMITED"
               width={182}
               height={33}
               className="h-[28px] sm:h-[32px] w-auto object-contain transition-opacity group-hover:opacity-90"

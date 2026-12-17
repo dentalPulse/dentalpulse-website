@@ -4,14 +4,14 @@ import Link from 'next/link';
 import { COMPANY_CONTACT } from '@/data/navigationData';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | DENTAL PULSE INC',
+  title: 'Privacy Policy | DENTAL PULSE INDIA PRIVATE LIMITED',
   description:
     'Learn how DentalPulse collects, protects, and uses information across our AI-powered customer intelligence platform for dental laboratories.',
   alternates: {
     canonical: 'https://dentalpulseai.com/privacy',
   },
   openGraph: {
-    title: 'Privacy Policy | DENTAL PULSE INC',
+    title: 'Privacy Policy | DENTAL PULSE INDIA PRIVATE LIMITED',
     description:
       'Learn how DentalPulse collects, protects, and uses information across our AI-powered customer intelligence platform for dental laboratories.',
     url: 'https://dentalpulseai.com/privacy',
@@ -44,7 +44,7 @@ export default function PrivacyPolicyPage() {
               1. Overview
             </h2>
             <p>
-              DENTAL PULSE INC (&ldquo;DentalPulse,&rdquo; &ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) provides an AI-powered customer intelligence, CRM, and automated marketing platform designed specifically for dental laboratories. This Privacy Policy explains how we collect, use, disclose, and safeguard information when you visit our website, request a demo, or use our software-as-a-service platform.
+              DENTAL PULSE INDIA PRIVATE LIMITED (&ldquo;DentalPulse,&rdquo; &ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) provides an AI-powered customer intelligence, CRM, and automated marketing platform designed specifically for dental laboratories. This Privacy Policy explains how we collect, use, disclose, and safeguard information when you visit our website, request a demo, or use our software-as-a-service platform.
             </p>
           </div>
 
@@ -124,8 +124,17 @@ export default function PrivacyPolicyPage() {
               If you have any questions about this Privacy Policy or our data practices, please contact us at:
             </p>
             <div className="text-[14px] sm:text-[15px] text-[#0A0A0A] font-medium space-y-1">
-              <div>DentalPulse</div>
-              <div>{COMPANY_CONTACT.addressLine1}, {COMPANY_CONTACT.addressLine2}</div>
+              <div>{COMPANY_CONTACT.companyName}</div>
+              <div>{COMPANY_CONTACT.addressLines.join(', ')}</div>
+              <div>
+                Phone:{' '}
+                <a
+                  href={`tel:${COMPANY_CONTACT.phone.replace(/\s+/g, '')}`}
+                  className="text-[#067A47] font-bold hover:underline"
+                >
+                  {COMPANY_CONTACT.phone}
+                </a>
+              </div>
               <div>
                 Email:{' '}
                 <a
