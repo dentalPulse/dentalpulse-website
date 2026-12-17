@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { COMPANY_CONTACT } from '@/data/navigationData';
 
 export function AboutContactCTA() {
   return (
@@ -40,9 +41,26 @@ export function AboutContactCTA() {
               ADDRESS
             </div>
             <span className="text-[#BDBDBD] leading-[1.6] block">
-              8 The Green, Suite A<br />
-              Dover, DE 19901, USA
+              {COMPANY_CONTACT.addressLines.map((line, index) => (
+                <React.Fragment key={line}>
+                  {line}
+                  {index < COMPANY_CONTACT.addressLines.length - 1 && <br />}
+                </React.Fragment>
+              ))}
             </span>
+          </div>
+
+          {/* Phone */}
+          <div>
+            <div className="font-mono text-[12px] font-bold text-[#12F095] mb-2 tracking-wider uppercase">
+              PHONE
+            </div>
+            <a
+              href={`tel:${COMPANY_CONTACT.phone.replace(/\s+/g, '')}`}
+              className="text-white hover:text-[#12F095] transition-colors font-medium inline-block"
+            >
+              {COMPANY_CONTACT.phone}
+            </a>
           </div>
 
           {/* Email */}

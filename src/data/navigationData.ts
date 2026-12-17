@@ -55,10 +55,19 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
 ];
 
 export const COMPANY_CONTACT = {
-  addressLine1: '8 The Green, Suite A',
-  addressLine2: 'Dover, DE 19901, USA',
+  companyName: 'DENTAL PULSE INDIA PRIVATE LIMITED',
+  addressLine1: 'A-802, 8th Floor, T-1',
+  addressLine2: 'Picasso Centre, Sector 61',
+  addressLine3: 'Gurgaon, Haryana 122002',
+  addressLine4: 'India',
+  addressLines: [
+    'A-802, 8th Floor, T-1',
+    'Picasso Centre, Sector 61',
+    'Gurgaon, Haryana 122002',
+    'India',
+  ],
   email: 'info@dentalpulseai.com',
-  phone: '+1 845 546 8181',
+  phone: '+919560194636',
 };
 
 export const SOCIAL_LINKS: SocialLink[] = [

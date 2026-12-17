@@ -4,14 +4,14 @@ import Link from 'next/link';
 import { COMPANY_CONTACT } from '@/data/navigationData';
 
 export const metadata: Metadata = {
-  title: 'Terms of Use | DENTAL PULSE INC',
+  title: 'Terms of Use | DENTAL PULSE INDIA PRIVATE LIMITED',
   description:
     'Read the Terms of Use governing access to and use of the DentalPulse customer intelligence platform and website.',
   alternates: {
     canonical: 'https://dentalpulseai.com/terms',
   },
   openGraph: {
-    title: 'Terms of Use | DENTAL PULSE INC',
+    title: 'Terms of Use | DENTAL PULSE INDIA PRIVATE LIMITED',
     description:
       'Read the Terms of Use governing access to and use of the DentalPulse customer intelligence platform and website.',
     url: 'https://dentalpulseai.com/terms',
@@ -120,8 +120,17 @@ export default function TermsOfUsePage() {
               Questions regarding these Terms of Use can be directed to our team at:
             </p>
             <div className="text-[14px] sm:text-[15px] text-[#0A0A0A] font-medium space-y-1">
-              <div>DentalPulse</div>
-              <div>{COMPANY_CONTACT.addressLine1}, {COMPANY_CONTACT.addressLine2}</div>
+              <div>{COMPANY_CONTACT.companyName}</div>
+              <div>{COMPANY_CONTACT.addressLines.join(', ')}</div>
+              <div>
+                Phone:{' '}
+                <a
+                  href={`tel:${COMPANY_CONTACT.phone.replace(/\s+/g, '')}`}
+                  className="text-[#067A47] font-bold hover:underline"
+                >
+                  {COMPANY_CONTACT.phone}
+                </a>
+              </div>
               <div>
                 Email:{' '}
                 <a

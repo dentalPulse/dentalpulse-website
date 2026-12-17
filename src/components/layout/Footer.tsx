@@ -104,7 +104,7 @@ export function Footer() {
               <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
                 <Image
                   src="/dental_pulse_white.png"
-                  alt="DENTAL PULSE INC"
+                  alt="DENTAL PULSE INDIA PRIVATE LIMITED"
                   width={182}
                   height={33}
                   className="h-[32px] w-auto object-contain transition-opacity group-hover:opacity-90"
@@ -133,8 +133,12 @@ export function Footer() {
             <div className="flex flex-col gap-3">
               <b className="text-white text-[14px] tracking-wide uppercase font-mono">Contact</b>
               <span className="text-[#BDBDBD] leading-relaxed">
-                {COMPANY_CONTACT.addressLine1}<br />
-                {COMPANY_CONTACT.addressLine2}
+                {COMPANY_CONTACT.addressLines.map((line, index) => (
+                  <React.Fragment key={line}>
+                    {line}
+                    {index < COMPANY_CONTACT.addressLines.length - 1 && <br />}
+                  </React.Fragment>
+                ))}
               </span>
               <motion.a
                 whileHover={{ x: 4 }}
@@ -172,7 +176,7 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-14 pt-6 border-t border-[#222222] flex flex-col sm:flex-row justify-between items-center gap-4 text-[13px] sm:text-[14px] text-[#7A7A7A]">
-          <span>© 2026 Dental Pulse. All rights reserved.</span>
+          <span>© 2026 {COMPANY_CONTACT.companyName}. All rights reserved.</span>
           <div className="flex items-center gap-5">
             <motion.div whileHover={{ y: -1 }}>
               <Link
