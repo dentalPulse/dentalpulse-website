@@ -124,11 +124,11 @@ export async function POST(request: Request) {
 
     const resend = new Resend(apiKey);
 
-    // Resolve recipient list: use DEMO_NOTIFICATION_EMAIL if defined, otherwise default to user's specified emails
+    // Merge DEFAULT_RECIPIENTS with any extra addresses in DEMO_NOTIFICATION_EMAIL (deduplicated)
     const envRecipients = process.env.DEMO_NOTIFICATION_EMAIL
       ? process.env.DEMO_NOTIFICATION_EMAIL.split(',').map((e) => e.trim()).filter(Boolean)
       : [];
-    const recipients = envRecipients.length > 0 ? envRecipients : DEFAULT_RECIPIENTS;
+    const recipients = Array.from(new Set([...DEFAULT_RECIPIENTS, ...envRecipients]));
 
     // From address: must be from a verified domain in Resend
     // e.g. "DentalPulse <demo@dentalpulseai.com>" or "DentalPulse <notifications@yourverifieddomain.com>"
