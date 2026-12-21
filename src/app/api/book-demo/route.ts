@@ -18,6 +18,7 @@ const DEFAULT_RECIPIENTS = [
   'dentalpulse2026@gmail.com',
   'info@dentalpulseai.com',
   'akash.manchanda@vuilive.com',
+  'arijeet.s@dentalpulseai.com'
 ];
 
 export async function POST(request: Request) {
