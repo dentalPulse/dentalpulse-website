@@ -3,7 +3,7 @@
 import React, { useRef, useState } from 'react';
 
 const CLOUDINARY_BASE = 'https://res.cloudinary.com/fysybyy3/video/upload';
-const VIDEO_VERSION_PATH = 'v1794821946/dental-pulse-video';
+const VIDEO_VERSION_PATH = 'v1798011977/Dental_Pulse_video_Revsd_1';
 
 // Optimized Cloudinary URLs for fast loading on mobile & desktop
 const PRODUCT_TOUR_VIDEO_MOBILE = `${CLOUDINARY_BASE}/w_720,q_auto:good,f_mp4,vc_auto/${VIDEO_VERSION_PATH}.mp4`;
