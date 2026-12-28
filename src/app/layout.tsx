@@ -87,6 +87,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${plusJakartaSans.variable} ${jetbrainsMono.variable} h-full antialiased scroll-smooth`}
     >
       <head>
+        {/* Google Tag Manager (GTM-PQT2JRPF) */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-PQT2JRPF"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+          }}
+        />
         {/* Schema.org Organization Structured Data */}
         <script
           type="application/ld+json"
